@@ -19,6 +19,7 @@ jobs:
       - uses: android-actions/setup-android@v3
         with:
           cmdline-tools-version: '13114758'
+          packages: ''   # default 'tools' package no longer exists; SDK packages are installed below
 
       # The app compiles against Android 17 (API 37); AndroidHiddenApiBypass 6.2 requires it.
       - run: sdkmanager "platforms;android-37.0" "build-tools;35.0.0"
