@@ -1,0 +1,11 @@
+open_manually = Abre esa página manualmente en Configuración.
+sec_quick = Configuración rápida
+setup_note = Deja también activado el efecto de luz trasera en la Configuración de HyperOS. Si el estroboscopio de llamada no aparece, desactiva el efecto de luz de llamadas propio de HyperOS.
+no_apps = Aún no hay apps. Agrega Teléfono, WhatsApp, Signal… abajo.
+types_rule = La configuración de un tipo tiene prioridad sobre la de los eventos de arriba.
+add_apps = Agregar apps
+add = + Agregar
+e_mirror_hint = Agregar los pasos otra vez en orden inverso (hasta %1$d parpadeos)
+m_save_failed = No se pudo guardar la configuración: %1$s
+m_not_confirmed = Anillo no confirmado. Comprueba que el efecto de luz trasera esté activado en la Configuración de HyperOS.
+r_unmonitored = app no supervisada, toca para agregarla

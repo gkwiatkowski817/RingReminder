@@ -1,0 +1,1 @@
+0.9.1 — 47 interface languages with a per-app language picker; all remaining screens translated; right-to-left support (Arabic, Hebrew, Urdu). Two HyperOS fades (Fade, Fade fast), a stronger stop for built-in animations, an experimental speed test, and a single merged Phone entry.

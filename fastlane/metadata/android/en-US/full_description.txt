@@ -1,0 +1,26 @@
+RingReminder turns the rear LED ring of the POCO F9 Ultra into a notification reminder.
+
+Instead of the stock three flashes, the ring repeats a light pattern for the apps and
+notification types you choose — and keeps repeating until you read the notification.
+
+This is a device-specific app. It only does anything on the POCO F9 Ultra, whose rear ring
+sits around the subwoofer. On other phones it installs but the ring stays dark.
+
+Features
+• Repeat patterns until a notification is read, with an adjustable pause between repeats.
+• Pattern types: blink, strobe, steps (an up/down ramp), and the built-in HyperOS fades.
+• Per-app and per-notification-type settings — give a messenger, a group chat and a missed
+  call their own light.
+• Incoming calls strobe for the whole time the phone rings (only calls to you, not outgoing);
+  missed calls get their own pattern.
+• A live on-screen ring that mirrors the real one, so you can see a pattern before you use it.
+• Light and dark themes, three app icons, and 47 interface languages.
+• "Only when face down" option, and exact timing with the screen off.
+
+Privacy
+RingReminder has NO internet permission. It collects nothing and sends nothing — it cannot.
+Notification content is read only to tell apart message, call and missed-call events, and is
+never stored or transmitted. Your settings stay in the app's private storage.
+
+The ring is red only (the F9 Ultra covers the LED with red plastic); brightness is controlled
+by HyperOS. Keep the rear light effect enabled in HyperOS Settings.

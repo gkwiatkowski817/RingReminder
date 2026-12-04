@@ -1,0 +1,1 @@
+0.9.1 — 47 języków interfejsu z wyborem języka per aplikacja; przetłumaczone wszystkie pozostałe ekrany; obsługa pisma od prawej do lewej (arabski, hebrajski, urdu). Dwa zanikania HyperOS (Zanikanie, Szybkie zanikanie), silniejsze zatrzymanie wbudowanych animacji, eksperymentalny test szybkości oraz jeden scalony wpis Telefon.

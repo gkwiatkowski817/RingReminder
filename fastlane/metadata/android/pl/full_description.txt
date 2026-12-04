@@ -1,0 +1,26 @@
+RingReminder zmienia tylny pierścień LED w POCO F9 Ultra w przypomnienie o powiadomieniach.
+
+Zamiast fabrycznych trzech mignięć pierścień powtarza wybrany wzorzec światła dla aplikacji
+i typów powiadomień, które wskażesz — i powtarza go, dopóki nie przeczytasz powiadomienia.
+
+To aplikacja pod konkretny telefon. Działa tylko na POCO F9 Ultra, którego pierścień otacza
+subwoofer z tyłu. Na innych telefonach instaluje się, ale pierścień pozostaje wygaszony.
+
+Funkcje
+• Powtarzanie wzorców aż do przeczytania powiadomienia, z regulowaną przerwą między powtórzeniami.
+• Typy wzorców: miganie, stroboskop, kroki (narastanie/opadanie) oraz wbudowane zanikania HyperOS.
+• Ustawienia per aplikacja i per typ powiadomienia — nadaj komunikatorowi, czatowi grupowemu
+  i nieodebranemu połączeniu osobne światło.
+• Połączenia przychodzące migają stroboskopem przez cały czas dzwonienia (tylko do Ciebie, nie
+  wychodzące); nieodebrane połączenia mają własny wzorzec.
+• Pierścień na ekranie na żywo odwzorowuje prawdziwy, więc zobaczysz wzorzec przed użyciem.
+• Jasny i ciemny motyw, trzy ikony aplikacji i 47 języków interfejsu.
+• Opcja „tylko ekranem w dół" oraz dokładny czas przy wyłączonym ekranie.
+
+Prywatność
+RingReminder NIE ma uprawnienia do internetu. Niczego nie zbiera i nie wysyła — nie jest w
+stanie. Treść powiadomień czyta tylko po to, by odróżnić wiadomość, połączenie i nieodebrane
+połączenie; nigdy jej nie zapisuje ani nie wysyła. Ustawienia zostają w prywatnej pamięci aplikacji.
+
+Pierścień świeci tylko na czerwono (F9 Ultra zasłania LED czerwonym plastikiem); jasność ustala
+HyperOS. Pozostaw włączony efekt tylnego światła w Ustawieniach HyperOS.
