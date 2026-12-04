@@ -57,7 +57,7 @@ Shizuku, no USB debugging**. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Build
 
-Requirements: JDK 17, Android SDK Platform 37 (`platforms;android-37.0`), Build-Tools 35.0.0.
+Requirements: JDK 21 (Robolectric tests need it; the app itself targets Java 17), Android SDK Platform 37 (`platforms;android-37.0`), Build-Tools 35.0.0.
 
 ```bash
 ./gradlew testDebugUnitTest      # unit + screenshot tests

@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '21'   # Robolectric's Android 16 (API 36) runtime needs Java 21
 
       # cmdline-tools 19.0 (build 13114758): newer releases write SDK metadata AGP 8.13 cannot read.
       - uses: android-actions/setup-android@v3
